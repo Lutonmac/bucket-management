@@ -8,6 +8,8 @@ This project demonstrates the creation, configuration, and cleanup of an Amazon 
 
 ## 📑 Table of Contents
 
+- [📌 Overview](#-overview)
+- [🏗️ Architecture](#️-architecture)
 - [🚀 Objectives](#-objectives)
 - [📋 Prerequisites](#-prerequisites)
 - [🛠️ Steps Performed](#️-steps-performed)
@@ -22,6 +24,23 @@ This project demonstrates the creation, configuration, and cleanup of an Amazon 
 - [💡 Outcome](#-outcome)
 - [📚 Tools Used](#-tools-used)
 - [🧠 Author](#-author)
+
+---
+
+## 🏗️ Architecture
+
+This project follows a simple secure S3 architecture:
+
+* **User Interaction:** Interacts with AWS S3 via AWS Console or CLI.
+* **Bucket Configuration:**
+    * Block Public Access enabled.
+    * Server-side encryption (SSE-S3).
+    * Bucket owner enforced (ACLs disabled).
+* **Automation:** Lifecycle policy automates object deletion after 30 days.
+
+```
+User → AWS CLI / Console → S3 Bucket → Lifecycle Rule → Auto Deletion
+```
 
 ---
 
